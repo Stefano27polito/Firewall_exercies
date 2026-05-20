@@ -1,0 +1,77 @@
+\documentclass[a4paper,12pt]{article} % Use the standard "article" class
+\usepackage{latex-templates/styles/polito}      % Load the custom package for Politecnico di Torino - Cybersecurity
+
+% Additional necessary packages
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage[dvipsnames]{xcolor}  % Extended color options
+\usepackage{graphicx}            % Include images
+\usepackage{subcaption}          % Sub-figures and captions
+\usepackage{booktabs}            % Enhanced table formatting
+\usepackage{amsmath, amssymb}    % Math symbols and environments
+\usepackage{wrapfig}             % Text wrapping around figures
+\usepackage{soul}                % Highlighting text
+\usepackage{float}               % Float control for figures/tables
+\usepackage{tcolorbox}           % Colored boxes
+\usepackage{textgreek}           % Greek letters in text mode
+\usepackage{tikz}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{mathtools}
+\usepackage{amsmath}        % se non già presente
+\usepackage{cancel}
+\usepackage{xcolor}      
+
+\newcommand{\circleast}{\tikz[baseline=(X.base)] \node[draw,circle,inner sep=0.7pt] (X) {$*$};}
+
+\newcommand{\vect}[1]{\underline{#1}}
+
+\graphicspath{{./images/}} % Path for images
+%New command for defBox or theorem box :
+\tcbuselibrary{theorems}
+
+% Define the custom definition box mapped to \begin{defBox}{<title>}
+\newtcbtheorem[]{defBox}{}%
+{colback=green!5,colframe=green!35!black,fonttitle=\bfseries}{th}
+
+% THEOREM BOX (Blue)
+\newtcbtheorem[]{thmBox}{}%
+{colback=blue!5,colframe=blue!60!black,fonttitle=\bfseries}{thm}
+
+% PROPOSITION BOX (Purple)
+\newtcbtheorem[]{propBox}{}%
+{colback=violet!5,colframe=violet!60!black,fonttitle=\bfseries}{prop}
+
+% General document information
+\title{Lecture Notes of \\Post-Quantum Cryptography}
+\degree{Master's Degree in Cybersecurity}
+\author{Stefano Pietro Sternativo}
+\professor{Nadir Murru}
+\academicyear{2025/2026}
+\date{\today}
+
+\begin{document}
+
+\maketitlecustom % Custom command to create the personalized title page
+
+\tableofcontents % Generate the table of contents
+\newpage
+
+\def\slides{slides/sample-2.pdf}
+\include{sections/section01}
+
+\def\slides{slides/sample-2.pdf}
+\include{sections/section02}
+\include{sections/section03}
+\include{sections/section04}
+\include{sections/section05}
+\include{sections/section06}
+\include{sections/section07}
+
+
+
+\appendix
+\section{Appendix A}
+% Content of Appendix A
+
+\end{document}
